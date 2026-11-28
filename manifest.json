@@ -1,0 +1,13 @@
+{
+  "name": "خط سيري - المدارس والمعلمون",
+  "short_name": "خط سيري",
+  "description": "إدارة المدارس والمعلمين وخط السير الشهري",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f6",
+  "theme_color": "#126e63",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
